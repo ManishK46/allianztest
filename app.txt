@@ -1,2 +1,4 @@
 Hello 
 This is a new file for Demo
+
+New line added for second commit
